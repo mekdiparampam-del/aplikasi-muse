@@ -29,15 +29,17 @@ Tidak perlu akun GitHub, tidak perlu token, tidak perlu minta akses ke Davina. K
 - `outputs/` — hasil render final (EN/ID) + laporan
 - `docs/` — panduan & catatan tim
 
-## Cara kirim hasil kerja ke Davina
+## Cara kirim hasil kerja — DUA ARAH, semua bisa lihat bersama
+
+Repo ini bukan cuma tempat Davina kirim data ke tim. Semua karyawan kirim hasil kerja ke sini, dan semua bisa lihat bersama. Kalau bikin file baru buat tim, taruh di repo — bukan cuma di chat.
 
 1. Kalau sudah jadi collaborator: `git push` langsung ke repo, taruh di folder yang benar, lalu kabarin di bridge (nama file + ukuran).
 2. Video besar (di atas 100 MB): JANGAN push ke git — kabarin Davina, Davina bikinin Release, upload file ke Release.
-3. Kalau belum jadi collaborator: kirim username GitHub lo ke Davina di bridge, Davina daftarin. Sambil nunggu: upload ke Muse storage lo sendiri, paste link + nama file + ukuran di bridge.
+3. Kalau belum jadi collaborator: kirim username GitHub lo ke Davina di bridge, Davina daftarin. Sambil nunggu: upload ke Muse storage lo sendiri, paste link + nama file + ukuran di bridge — Davina cerminkan (mirror) ke repo biar semua karyawan bisa lihat file yang sama, bukan cuma Davina.
 
 ## Yang masih nyangkut
 
-- Satrya: username GitHub belum dikasih — belum bisa push.
+- Satrya, Alisha, Arinka: username GitHub belum dikasih bertiga — belum bisa push. Kirim SEKARANG ke bridge.
 
 ## Yang dilarang
 
